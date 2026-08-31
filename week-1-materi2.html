@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .btn-utama { 
+            color:blue;
+            padding: 10px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 5px;
+            box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+        }
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        }
+    input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 10px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+    }
+    </style>
+</head>
+
+<body>
+    <header>
+        <p>"ini akan jadi header" //after revisi : didalam body dan udah benar header bukan head</p>
+        <nav>
+            <p>"ini akan jadi nav" //after revisi : didalam body</p>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <form>
+                <label for="nama">Nama Barang:</label>
+                <input type="text" id="nama" name="nama">
+                <label for="kategori">Kategori:</label>
+                <select id="kategori" name="kategori">
+                    <option value="pakaian">Pakaian</option>
+                    <option value="elektronik">Elektronik</option>
+                    <option value="buku">Buku</option>
+                </select>
+                <label for="Deskripsi">Deskripsi Barang: </label>
+                <textarea id="Deskripsi" name="Deskripsi"></textarea>
+                <button class="btn-utama" type="submit">Jual Sekarang</button>
+            </form>
+        </section>
+
+        <section>
+            <p>"kenapa barang preloved?"</p>
+        </section>
+
+        <section>
+            <article>
+                <p>"sepatu basket bekas"</p>
+            </article>
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>"ini akan jadi footer" //after revisi : didalam body</p> 
+    </footer>
+</body>
+
+
+</html>
